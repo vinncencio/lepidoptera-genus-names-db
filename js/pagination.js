@@ -62,7 +62,6 @@ class Pagination {
                 search: this.searchTerm,
                 search_field: this.searchFieldValue
             });
-            
             const response = await fetch(`${this.apiUrl}?${params}`);
             const data = await response.json();
             // console.log(data);
@@ -70,7 +69,6 @@ class Pagination {
             this.totalPages = data.total_pages;
             this.total = data.total;
             this.renderTotal();
-
             this.renderData(data.data);
             this.renderPagination();
         } catch (error) {
@@ -155,9 +153,7 @@ class Pagination {
     }
     
     goToPage(page) {
-        if (page < 1 || page > this.totalPages || page === this.currentPage) {
-            return;
-        }
+        if (page < 1 || page > this.totalPages || page === this.currentPage) return;
         this.currentPage = page;
         this.loadData();
         

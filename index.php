@@ -20,14 +20,14 @@ include(ROOT . 'templates/head.php');
     <div class="container">
         <header class="header">
             <h2 class="title-header">База данных таксономических названий чешуекрылых насекомых </h2>
-            <p class="subtitle-header">Lepidoptera Taxon Names Database</p>
+            <p class="subtitle-header">Lepidoptera Taxon-Names Database</p>
         </header>
         <div class="filters" id="searchLine">
             <input type="text" id="search-input" placeholder="введите название...">
             <select id="search-field">
-                <option value="Genus">Search by Genus</option>
-                <option value="Family">Search by Family</option>
-                <option value="Species">Search by Species</option>
+                <option value="Genus" selected>Search by Genus</option>
+                <!-- <option value="Family">Search by Family</option> -->
+                <!-- <option value="Species">Search by Species</option> -->
             </select>
             <!-- <button class="search-btn" type="submit">найти</button> -->
             <select id="page-size">
@@ -43,7 +43,7 @@ include(ROOT . 'templates/head.php');
         <table>
             <thead>
                 <tr>
-                    <th>ID</th>
+                    <th>#</th>
                     <th>Name</th>
                     <th>Familia</th>
                     <th>Status</th>

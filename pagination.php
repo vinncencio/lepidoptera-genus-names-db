@@ -50,7 +50,7 @@ $totalPages = ceil($totalRows / $limit);
 $stmt->close();
 
 // Получение данных с пагинацией
-$query = "SELECT `id`, `Superfamily`, `Family`, `Subfamily`, `Genus`, `Author`, `Year`, `Status`, `Journal`, `Volume`, `Number`, `Page`, `Type_Sp_Genus`, `Type_Sp` FROM genus_names";
+$query = "SELECT `id`, `Family`, `Genus`, `Author`, `Year`, `Status` FROM genus_names";
 if (!empty($search)) {
     $query .= " WHERE $searchField LIKE ?";
 }

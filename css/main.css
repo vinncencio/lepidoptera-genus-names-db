@@ -190,7 +190,7 @@ pre.code {
 
 /* Blocks */
 .header {
-  padding: 30px 10px;
+  padding: 10px;
   line-height: 1.2;
   font-size: 24px;
 }
@@ -230,7 +230,7 @@ pre.code {
 }
 
 .header {
-  padding: 30px 10px;
+  padding: 10px;
   line-height: 1.2;
   font-size: 24px;
 }
@@ -517,7 +517,7 @@ table tr:hover {
 
 .footer {
   margin: 0 auto;
-  padding: 30px;
+  padding: 20px;
   min-height: 10vh;
 }
 
