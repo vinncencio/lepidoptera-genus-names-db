@@ -1,0 +1,29 @@
+.header {
+    padding: 30px 10px;
+    line-height: 1.2;
+    font-size: 24px;
+}
+.title-header {
+    font-weight: 600;
+}
+.subtitle-header {
+    font-weight: 400;
+}
+.logo {
+    padding: 30px;
+    font-weight: 700;
+    font-size: 24px;
+}
+.taxon-syst-pos {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    align-items: center;
+    font-size: 18px;
+}
+.taxon-syst-name {
+    font-size: 16px;
+}
+.taxon-syst-sep {
+    color: rgb(65, 65, 65);
+}
