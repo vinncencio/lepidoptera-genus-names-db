@@ -58,10 +58,4 @@ include(ROOT . 'templates/head.php');
         </div>
     </div>
 </main>
-<footer class="footer">
-    <div class="footer-copyright">V&#160;&#169; 2026</div>
-</footer>
-<script src="<?=HOST?>./js/pagination.js"></script>
-</body>
-</html>
-
+<?php include(ROOT . 'templates/footer.php'); ?> 

@@ -67,8 +67,7 @@ class Pagination {
             // console.log(data);
 
             this.totalPages = data.total_pages;
-            this.total = data.total;
-            this.renderTotal();
+            this.renderTotal(data.total);
             this.renderData(data.data);
             this.renderPagination();
         } catch (error) {
@@ -93,10 +92,9 @@ class Pagination {
         this.dataContainer.innerHTML = html;
     }
 
-    renderTotal(){
+    renderTotal(count){
         if (!this.totalContainer) return;
-        const html = `${this.total}`;
-        this.totalContainer.innerHTML = html;
+        this.totalContainer.textContent = count;
     }
     
     escapeHtml(text) {
@@ -107,7 +105,6 @@ class Pagination {
     
     renderPagination() {
         if (!this.container) return;
-        
         let html = '';
         
         // Кнопка "Предыдущая"
@@ -122,11 +119,9 @@ class Pagination {
         const maxVisiblePages = 5;
         let startPage = Math.max(1, this.currentPage - Math.floor(maxVisiblePages / 2));
         let endPage = Math.min(this.totalPages, startPage + maxVisiblePages - 1);
-        
         if (endPage - startPage + 1 < maxVisiblePages) {
             startPage = Math.max(1, endPage - maxVisiblePages + 1);
         }
-        
         for (let i = startPage; i <= endPage; i++) {
             html += `
                 <button class="page-btn ${i === this.currentPage ? 'active' : ''}" 

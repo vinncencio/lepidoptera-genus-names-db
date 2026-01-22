@@ -3,7 +3,7 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Lepidoptera Taxon Names Database</title>
+        <title>Lepidoptera Taxon-Names Database</title>
         <link rel="stylesheet" href="./css/main.css">
         <link rel="shortcut icon" href="./favicon/favicon.ico" type="image/x-icon">
         <link rel="apple-touch-icon" sizes="114x114" href="./favicon/apple-icon-114x114.png">
